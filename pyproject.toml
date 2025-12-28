@@ -1,0 +1,33 @@
+[project]
+name = "weather_app"
+version = "0.1.0"
+description = "GFS 24-hour snowfall visualization package"
+authors = [
+    { name = "Your Name", email = "you@example.com" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+dependencies = [
+    "requests",
+    "xarray",
+    "matplotlib",
+    "cartopy",
+    "cfgrib",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.envs.default]
+# Use UV to create environment, Python version can be specified here
+python = "3.12"
+
+[tool.hatch.envs.default.dependencies]
+requests = "*"
+xarray = "*"
+matplotlib = "*"
+cartopy = "*"
+cfgrib = "*"
